@@ -1,0 +1,20 @@
+{
+  "mode": "partial",
+  "train_n": 2000,
+  "params": 2468488,
+  "max_len": 128,
+  "batch": 8,
+  "val": {
+    "macro_f1": 0.3966895938980177,
+    "micro_f1": 0.5203039035892062,
+    "exact_match": 0.141
+  },
+  "test": {
+    "macro_f1": 0.2919846629325124,
+    "micro_f1": 0.44847112117780297,
+    "exact_match": 0.09143855562026791
+  },
+  "time_epoch": 33.67154999999995,
+  "device": "CPU",
+  "best_epoch": 2
+}

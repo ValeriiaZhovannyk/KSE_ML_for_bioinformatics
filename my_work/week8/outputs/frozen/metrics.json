@@ -1,0 +1,20 @@
+{
+  "mode": "frozen",
+  "train_n": 2000,
+  "params": 2568,
+  "max_len": 128,
+  "batch": 8,
+  "val": {
+    "macro_f1": 0.3610904056690841,
+    "micro_f1": 0.4505386875612145,
+    "exact_match": 0.108
+  },
+  "test": {
+    "macro_f1": 0.26840282951989064,
+    "micro_f1": 0.39664804469273746,
+    "exact_match": 0.10133954571927781
+  },
+  "time_epoch": 19.369912032333257,
+  "device": "CPU",
+  "best_epoch": 3
+}
