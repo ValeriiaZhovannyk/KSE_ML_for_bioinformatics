@@ -1,0 +1,15 @@
+Split,Representation,Model,ROC_AUC,PR_AUC,BalancedAcc,F1,Accuracy
+random,Morgan fingerprints,RandomForest,0.8102,0.6369,0.7312,0.5946,0.8048
+random,Morgan fingerprints,XGBoost,0.7729,0.5989,0.6918,0.5296,0.7491
+random,small descriptors,RandomForest,0.7529,0.5743,0.6946,0.5391,0.7807
+random,small descriptors,XGBoost,0.7587,0.5331,0.7038,0.5425,0.7398
+random,Morgan fingerprints,LogReg,0.7353,0.4983,0.6763,0.5091,0.7491
+random,small descriptors,LogReg,0.6813,0.4086,0.6175,0.4402,0.6171
+random,baseline (majority),DummyMajority,0.5,0.2435,0.5,0.0,0.7565
+scaffold,Morgan fingerprints,RandomForest,0.7299,0.5862,0.6723,0.5306,0.743
+scaffold,Morgan fingerprints,XGBoost,0.6825,0.5767,0.6637,0.5241,0.7058
+scaffold,small descriptors,RandomForest,0.7728,0.5611,0.6568,0.5018,0.7486
+scaffold,small descriptors,XGBoost,0.7331,0.5493,0.6872,0.5541,0.7393
+scaffold,Morgan fingerprints,LogReg,0.7111,0.511,0.6442,0.4969,0.6946
+scaffold,small descriptors,LogReg,0.601,0.3796,0.5366,0.3854,0.5605
+scaffold,baseline (majority),DummyMajority,0.5,0.2868,0.5,0.0,0.7132
