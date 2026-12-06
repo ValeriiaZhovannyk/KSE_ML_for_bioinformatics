@@ -1,0 +1,21 @@
+{
+  "model": "best.pt",
+  "imgsz": 224,
+  "calibration_images": 24,
+  "files": {
+    "fp32": "best_fp32_224.tflite",
+    "fp16": "best_fp16_224.tflite",
+    "int8_split": "best_int8_split_224.tflite",
+    "int8w_dynamic": "best_int8w_dynamic_224.tflite",
+    "int8w_int16act": "best_int8w_int16act_224.tflite"
+  },
+  "size_mib": {
+    "best_fp32_224.tflite": 9.981,
+    "best_fp16_224.tflite": 5.047,
+    "best_int8_split_224.tflite": 2.774,
+    "best_int8w_dynamic_224.tflite": 2.674,
+    "best_int8w_int16act_224.tflite": 2.878,
+    "original .pt": 5.214
+  },
+  "failures": []
+}
