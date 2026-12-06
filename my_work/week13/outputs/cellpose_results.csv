@@ -1,0 +1,7 @@
+image,input_shape,diameter_hint,n_objects,median_area_px,seconds_cpu
+confocal,"(512, 512, 3)",,144,726.5,8.9
+brightfield_crop,"(512, 512)",,150,338.0,8.9
+brightfield_full,"(512, 512)",,589,67.0,8.5
+organoid,"(384, 512)",,0,0.0,5.0
+organoid,"(384, 512)",250.0,1,57488.0,2.4
+plate,"(288, 512, 3)",,15,275.0,4.8
