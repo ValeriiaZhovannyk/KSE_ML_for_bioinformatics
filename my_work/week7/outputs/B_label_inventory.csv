@@ -1,0 +1,31 @@
+part,image,width,height,mode,boxes,problems,split
+part1,16 open.jpg,850,567,RGB,59,ok,train
+part1,18 count.jpg,850,567,RGB,80,ok,train
+part1,18 open.jpg,850,567,RGB,80,ok,train
+part1,19 open.jpg,850,567,RGB,38,ok,train
+part1,20 open.jpg,850,567,RGB,40,ok,val
+part1,21 count.jpg,850,567,RGB,38,ok,train
+part1,21 open.jpg,850,567,RGB,38,ok,train
+part1,37 open.jpg,850,567,RGB,54,ok,train
+part1,39 open.jpg,850,567,RGB,64,ok,val
+part1,40 open.jpg,850,567,RGB,29,ok,train
+part2,41 open.jpg,850,567,RGB,19,ok,train
+part2,42 open.jpg,850,567,RGB,33,ok,val
+part2,702.jpg,850,834,RGB,268,ok,train
+part2,707.jpg,850,846,RGB,335,ok,train
+part2,776.jpg,850,830,RGB,337,ok,train
+part2,E c 1 RAW.png,2048,1536,RGB,41,ok,train
+part2,E c 2 RAW.png,2048,1536,RGB,96,ok,val
+part2,frame_74.png,720,720,L,78,ok,train
+part2,frame_80.png,720,720,L,48,ok,val
+part2,frame_92.png,720,720,L,2,ok,train
+part3,frame_106.png,720,720,L,25,ok,train
+part3,frame_112.png,720,720,L,4,ok,train
+part3,frame_120.png,720,720,L,7,ok,train
+part3,frame_180.png,720,720,L,44,ok,train
+part3,frame_276.png,720,720,L,71,ok,train
+part3,frame_278.png,720,720,L,14,ok,train
+part3,frame_301.png,720,720,L,15,ok,train
+part3,frame_320.png,720,720,L,112,ok,val
+part3,frame_94.png,720,720,L,7,ok,train
+part3,frame_97.png,720,720,L,14,ok,val

@@ -1,0 +1,8 @@
+task,model,data,main metric
+classification,SmallCNN baseline,blood-cell test set,"accuracy 0.719, macro F1 0.712"
+classification,SmallCNN batch norm,blood-cell test set,"accuracy 0.840, macro F1 0.841"
+detection,YOLO11n round1,7 fixed validation images,"P 0.865, R 0.726, mAP50 0.796, mAP50-95 0.391"
+detection,YOLO11n round2,7 fixed validation images,"P 0.846, R 0.830, mAP50 0.851, mAP50-95 0.490"
+segmentation,Cellpose cpsam sensitive,D2_gTRIZMA1-2_004.tif,"160 objects, median area 576.0 px (no ground truth)"
+segmentation,Cellpose cpsam default,D2_gTRIZMA1-2_004.tif,"146 objects, median area 532.5 px (no ground truth)"
+segmentation,Cellpose cpsam conservative,D2_gTRIZMA1-2_004.tif,"128 objects, median area 462.0 px (no ground truth)"

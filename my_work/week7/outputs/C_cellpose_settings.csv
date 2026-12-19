@@ -1,0 +1,4 @@
+setting,flow_threshold,cellprob_threshold,min_size,objects,median area (px),objects < 50 px,mean solidity,covered %,seconds
+sensitive,0.8,-1.0,5,160,576.0,2,0.84,32.32,14.11
+default,0.4,0.0,15,146,532.5,0,0.83,28.24,13.72
+conservative,0.2,1.0,60,128,462.0,0,0.83,21.88,13.57
