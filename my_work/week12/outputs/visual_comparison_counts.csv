@@ -1,0 +1,12 @@
+image,set,labelled,boxes .pt,boxes INT8,mean conf .pt,mean conf INT8,Δ boxes
+colonies2__707.jpg,val,335.0,156,12,0.4329318404197693,0.322265625,-144
+colonies2__frame_74.png,val,78.0,64,7,0.49821949005126953,0.3035714328289032,-57
+colonies_3rd_part__frame_180.png,val,44.0,35,20,0.43453866243362427,0.3775390684604645,-15
+colonies_3rd_part__frame_278.png,val,14.0,15,17,0.6530532836914062,0.5199908018112183,2
+labeled_colonies_part1__21_count.jpg,val,38.0,29,22,0.44357460737228394,0.3577769994735718,-7
+labeled_colonies_part1__37_open.jpg,val,54.0,60,80,0.588593065738678,0.5552734136581421,20
+"Plate 1 with cfu count, dark.jpg",test: dim,,39,9,0.5155799388885498,0.3116319477558136,-30
+Ps a 2 total count Raw.png,test: crowded,,35,34,0.6202734708786011,0.540900707244873,-1
+frame_338.png,"test: video frame (blurry, low-res)",,77,0,0.5571534037590027,0.0,-77
+mixed yeast 1d.jpg,test: unusual (yeast),,10,9,0.5553649663925171,0.5295138955116272,-1
+WIN_20240422_12_22_31_Pro.jpg,"test: webcam, different plate position",,1,1,0.3208913803100586,0.2734375,0
